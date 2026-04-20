@@ -47,7 +47,7 @@ public class Percobaan_array {
         }else{//kondisi jika angka yang dicari tidak ada dalam array
             JOptionPane.showMessageDialog(null, "Angka"+cari+"tidak tersedia dalam array");
          }
-        total =0;
+        total =0;//menjumlahkan angka yang berada pada index ganjil
         for(int a=0;a<data.length;a++){
             for(int b=0;b<data[a].length;b++){
                 if(b%2==1){
@@ -55,7 +55,7 @@ public class Percobaan_array {
                 }
             }
         }
-        for(int c=0;c<data.length;c++){
+        for(int c=0;c<data.length;c++){//menampilkan array yang sudah diubah
             for(int d=0;d<data[c].length;d++){
                 System.out.print(data[c][d]+" ");
             }
