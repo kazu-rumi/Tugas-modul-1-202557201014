@@ -44,14 +44,23 @@ public class Percobaan_array {
                     data[c][d]=baru;
                 }
         }
-        }else{
+        }else{//kondisi jika angka yang dicari tidak ada dalam array
             JOptionPane.showMessageDialog(null, "Angka"+cari+"tidak tersedia dalam array");
          }
+        total =0;
+        for(int a=0;a<data.length;a++){
+            for(int b=0;b<data[a].length;b++){
+                if(b%2==1){
+                   total += data[a][b];
+                }
+            }
+        }
         for(int c=0;c<data.length;c++){
             for(int d=0;d<data[c].length;d++){
                 System.out.print(data[c][d]+" ");
             }
             System.out.println();
         }
+        System.out.println("Total pada bilangan ganjil : "+total);
     }
 }
