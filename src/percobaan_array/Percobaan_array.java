@@ -43,9 +43,15 @@ public class Percobaan_array {
                 if(data[c][d]==cari){
                     data[c][d]=baru;
                 }
-        } 
+        }
         }else{
             JOptionPane.showMessageDialog(null, "Angka"+cari+"tidak tersedia dalam array");
          }
+        for(int c=0;c<data.length;c++){
+            for(int d=0;d<data[c].length;d++){
+                System.out.print(data[c][d]+" ");
+            }
+            System.out.println();
+        }
     }
 }
