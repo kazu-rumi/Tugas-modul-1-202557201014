@@ -33,8 +33,19 @@ public class Percobaan_array {
                 jumlah++;
             }
         }
-        if(jumlah>1){
+        if(jumlah>1){//kondisi untuk mencari letak angka yang dicari
             JOptionPane.showMessageDialog(null, "Angka "+cari+" ada pada :\n"+code);
-        }
+            String AngkaBaru = JOptionPane.showInputDialog("Diganti dengan angka berapa?");
+            int baru = Integer.parseInt(AngkaBaru);
+            
+        for(int c=0;c<data.length;c++){
+            for(int d=0;d<data[c].length;d++)
+                if(data[c][d]==cari){
+                    data[c][d]=baru;
+                }
+        } 
+        }else{
+            JOptionPane.showMessageDialog(null, "Angka"+cari+"tidak tersedia dalam array");
+         }
     }
 }
